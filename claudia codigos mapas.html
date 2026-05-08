@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Uso de iframe</title>
+    <!-- Importamos una fuente moderna (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Sección de Cabecera (Branding) -->
+    <header class="hero-section">
+        <h1>Puntos de Abordaje</h1>
+        <p>Encuentra tu terminal más cercana y planea tu próxima aventura.</p>
+    </header>
+
+    <main class="contenedor-padre">
+        <!-- Columna Izquierda: Tarjetas de Información -->
+        <section class="left-section">
+            <div class="block">
+                <span class="badge">Principal</span>
+                <h2>CAPU</h2>
+                <p class="address">Boulevard Norte No. 4222, Col. Las Cuartillas</p>
+                <p class="phone">📞 222 273 8399</p>
+            </div>
+
+            <div class="block">
+                <h2>Autobuses Puebla</h2>
+                <p class="address">Av 6 Pte 1186, San Miguelito</p>
+                <p class="phone">📞 222 235 4557</p>
+            </div>
+
+             <div class="block">
+                <h2>Autobuses Puebla</h2>
+                <p class="address">Av el Payaso banana</p>
+                <img src="" alt="" width="" height="">
+                <p class="phone"> 222 0000 531</p>
+            </div>
+        </section>
+
+        <!-- Columna Derecha: El Mapa (Visualizador) -->
+        <section class="right-section">
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.421!2d-98.199!3d19.04!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDAyJzI0LjAiTiA5OMKwMTEnNTYuNCJX!5e0!3m2!1ses!2smx!4v1" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="map-container">
+                <iframe src="multicamara.mp4"> </iframe>
+            </div> 
+        </section>
+         
+        <section>
+
+        </section>
+    </main>
+
+    <script src="pantalla carga.js"></script>
+</body>
+</html>
